@@ -28,5 +28,10 @@ export class LoginPage extends BasePage {
 
         await expect(this.errorMessage).toBeVisible();
     }
+     async verifyLoginError2() {
+
+        await expect(this.errorMessage).toBeVisible();
+        
+    }
 }
 
