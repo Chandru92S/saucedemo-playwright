@@ -46,4 +46,8 @@ export class HomePage extends BasePage {
 
         await this.cart.click();
     }
+    async openCart2() {
+
+        await this.cart.click();
+    }
 }
